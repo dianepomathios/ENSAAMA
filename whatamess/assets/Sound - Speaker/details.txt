@@ -1,0 +1,5 @@
+Name: Speaker
+ID: 1194
+Category: Sound
+Variant: Standard
+Description: People buy many of these to create surround sound.

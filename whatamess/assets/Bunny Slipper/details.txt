@@ -1,0 +1,5 @@
+Name: Bunny Slipper
+ID: 411
+Category: Fashion
+Variant: Standard
+Description: Cute animal shaped slipper. Too cute to step on?

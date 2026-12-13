@@ -1,0 +1,17 @@
+# Blender MTL File: 'None'
+# Material Count: 1
+
+newmtl noname
+map_Kd MetalPowerlines01.png
+map_Ka MetalPowerlines01.png
+map_d MetalPowerlines01_alpha.png
+map_Bump MetalPowerlines01_n.png
+map_Ks MetalPowerlines01_s.png
+Ns 874.826424
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
